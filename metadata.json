@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Expense Tracker",
+  "description": "A modern and intuitive web application to track your daily expenses. Add transactions, view them in a list, and visualize your spending habits with an interactive category chart.",
+  "requestFramePermissions": []
+}
